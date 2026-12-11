@@ -1,0 +1,32 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:bikeshowroomdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: MY87@anidd
+  h2:
+    console:
+      enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  sql:
+    init:
+      mode: never
+  
+server:
+  port: 8080
+
+jwt:
+  secret: change_this_secret_in_production
+  expiration-ms: 86400000
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html

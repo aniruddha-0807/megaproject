@@ -1,0 +1,2 @@
+-- Logical schema is driven by JPA entities.
+-- This file is left mostly empty; use it for custom constraints if needed.
